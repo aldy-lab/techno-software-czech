@@ -15,11 +15,11 @@ technical team augmentation, a spin-off of Damas Engineering. English at `/`, Cz
 - `tools/og.py` — renders a 1200×630 share card per page into `site/assets/img/og/`
 - `site/assets/js/main.js` — go-live CONFIG block at the top; every image on the site
   is a generated Bayer-dither drawing (no stock photos to license).
-- `site/` is what Vercel serves. **Warning:** the Vercel project is linked to this GitHub repo but its
-  Root Directory is NOT set, so every push to `main` makes a production deploy of the repo root —
-  an empty site that answers 404 everywhere. Until someone sets Vercel → Project → Settings →
-  Build and Deployment → Root Directory = `site`, always deploy from `site/` with the CLI **after**
-  pushing: `cd site && npx vercel deploy --prod`. (Once it is set, deploy from the repo root instead.)
+- `site/` is what Vercel serves. Deploy it with the CLI: `cd site && npx vercel deploy --prod`.
+  A push to GitHub does **not** deploy: the project is Git-linked with Root Directory unset, so a Git
+  deploy would publish the repo root (404 everywhere) — the root `vercel.json` switches Git deploys
+  off. To deploy on push instead, set Vercel → Settings → Build and Deployment → Root Directory =
+  `site` and delete the root `vercel.json`.
 
 ```
 python3 tools/build.py && python3 tools/i18n.py && python3 tools/og.py
@@ -72,13 +72,13 @@ The end screen links to the contact form. `assets/js/game.js` loads only on firs
 
 | Item | Effect until supplied |
 |---|---|
-| Mailbox for info@technosoftware.cz | The address is on the site and the forms send to it, but the domain has **no MX records** — mail to it bounces |
+| Mailbox for info@technosoftware.cz | **Done (seen 3 Dec 2026):** GoDaddy mail — MX secureserver.net, SPF `include:secureserver.net -all`, DMARC quarantine. A test message to it hasn't been confirmed |
 | Phone, LinkedIn → `CONFIG` in main.js | Links are removed |
-| Form endpoint (or at least an email) | No way to send an enquiry from the site |
+| Form endpoint (`MAIL_PROVIDER=resend` + key, optional) | The forms open the visitor's mail app to info@ (mailto). With Resend, they send from the page; Resend's sending domain needs its own DNS records at GoDaddy |
 | Domain | **Done:** technosoftware.cz (GoDaddy DNS → Vercel A/CNAME records), www → 308 to the bare domain, indexing on |
 | Written OK from Damas Engineering to use their logo and the "partner" wording | Logo, "spin-off" wording and figures (500 experts, 5 countries, 2012, ISO 9001) are Damas's own published claims, attributed as such |
 | Confirm service promises | "shortlist within a week", "2–4 weeks to onboard", "replacement guarantee", "reply within one business day", team sizes, EN/CZ/IT languages, EUR/USD/CZK billing — written as reasonable defaults, not supplied by the client |
-| Careers email or form endpoint (`CAREERS_EMAIL` / `FORM_ENDPOINT`) | Application form hidden; careers page shows the postal address instead. CV upload appears only with an endpoint |
+| Separate careers address (`CAREERS_EMAIL`, optional) | Applications go to info@ by mailto. CV upload appears only once the form endpoint is configured |
 | Real vacancies → `JOBS` in content.py | "Open positions" says none are published and points to the talent pool — no invented job ads |
 | Confirm candidate promises | "reply within a week", employment *or* IČO contract, perks wording, talent-pool retention of 2 years / 6 months (also in the privacy notice) |
 | Review the three insights articles | Written as general information with "not legal advice" notes; the DORA and Czech-contract pieces should be read by someone at the client before launch |
