@@ -1,7 +1,7 @@
 # Techno Software Czech — website
 
 Static one-page site for Techno Software Czech s.r.o. (IČO 29521513, Praha 1),
-technical team augmentation, a spin-off of Damas Engineering. English at `/`, Czech at `/cs/`.
+technical team augmentation. English at `/`, Czech at `/cs/`.
 
 - `tools/index.src.html` — the home page source and the shared header/footer/sprite (edit this, not `site/index.html`)
 - `tools/content.py` — FAQ, insights articles, careers profiles, perks and **vacancies (`JOBS`)**
@@ -76,7 +76,7 @@ The end screen links to the contact form. `assets/js/game.js` loads only on firs
 | Phone, LinkedIn → `CONFIG` in main.js | Links are removed |
 | Form endpoint (`MAIL_PROVIDER=resend` + key, optional) | The forms open the visitor's mail app to info@ (mailto). With Resend, they send from the page; Resend's sending domain needs its own DNS records at GoDaddy |
 | Domain | **Done:** technosoftware.cz (GoDaddy DNS → Vercel A/CNAME records), www → 308 to the bare domain, indexing on |
-| Written OK from Damas Engineering to use their logo and the "partner" wording | Logo, "spin-off" wording and figures (500 experts, 5 countries, 2012, ISO 9001) are Damas's own published claims, attributed as such |
+| Confirm the news band wording | Hero badge + blue band (3 Dec 2026): "a significant consulting contract … by a well-established company in the Czech Republic", client unnamed — Luca's own words; Damas removed site-wide the same day at his request |
 | Confirm service promises | "shortlist within a week", "2–4 weeks to onboard", "replacement guarantee", "reply within one business day", team sizes, EN/CZ/IT languages, EUR/USD/CZK billing — written as reasonable defaults, not supplied by the client |
 | Separate careers address (`CAREERS_EMAIL`, optional) | Applications go to info@ by mailto. CV upload appears only once the form endpoint is configured |
 | Real vacancies → `JOBS` in content.py | "Open positions" says none are published and points to the talent pool — no invented job ads |
