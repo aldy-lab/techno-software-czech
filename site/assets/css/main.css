@@ -263,7 +263,9 @@ body.menu-open { overflow: hidden; }
 @supports (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px)) {
   .partner-badge { -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
 }
-.partner-badge img { width: 104px; height: auto; flex: none; }
+.news-badge__date { flex: none; display: grid; justify-items: center; gap: 4px; min-width: 64px; color: var(--white); }
+.news-badge__date b { font-size: 2.1rem; font-weight: 340; line-height: 1; letter-spacing: -.04em; }
+.news-badge__date span { font-family: var(--mono); font-size: .64rem; letter-spacing: .12em; text-transform: uppercase; color: var(--cobalt-200); }
 .partner-badge__txt { display: grid; gap: 4px; border-left: 1px solid var(--rule-on-accent); padding-left: 16px; }
 .partner-badge__txt .label { color: var(--cobalt-200); }
 .partner-badge__txt .lc { text-transform: none; }
@@ -422,17 +424,6 @@ body.menu-open { overflow: hidden; }
 /* ---------- partner ---------- */
 .partner { overflow: clip; isolation: isolate; }
 .partner__canvas { position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%; image-rendering: pixelated; opacity: .9; }
-.partner__lockup {
-  display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: clamp(16px, 3vw, 48px);
-  padding-block: clamp(28px, 4vw, 56px); border-block: 1px solid var(--rule-on-accent); margin-bottom: clamp(40px, 6vw, 80px);
-}
-.partner__lockup > :first-child { justify-self: end; }
-.partner__lockup .logo { color: var(--white); }
-.partner__lockup .logo__mark { width: clamp(40px, 4.4vw, 60px); height: auto; aspect-ratio: 1; }
-.partner__lockup .logo__name { font-size: clamp(1.2rem, 2vw, 1.9rem); }
-.partner__lockup .logo__sub { font-size: clamp(.6rem, .8vw, .78rem); }
-.partner__x { font-family: var(--mono); font-size: clamp(1.1rem, 2vw, 1.6rem); color: var(--cobalt-200); font-weight: 300; }
-.partner__lockup img { width: clamp(140px, 15vw, 220px); height: auto; }
 .partner__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 24px; }
 .partner__grid h2 { font-size: clamp(2.1rem, 4.4vw, 4.4rem); font-weight: 380; line-height: 1; letter-spacing: -.04em; }
 .partner__grid .prose { color: rgba(255,255,255,.78); padding-left: clamp(14px, 1.6vw, 24px); }
@@ -443,6 +434,9 @@ body.menu-open { overflow: hidden; }
 .partner__stats span { color: rgba(255,255,255,.68); }
 .partner__note { grid-column: 1 / -1; margin-top: 24px; color: rgba(255,255,255,.55); font-size: .85rem; }
 .partner .link-arrow { color: var(--white); }
+.news__kicker { color: var(--cobalt-200); margin-bottom: clamp(20px, 2.6vw, 36px); }
+.partner__stats--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.partner__stats--3 b { font-size: clamp(1.7rem, 3.2vw, 3rem); }
 
 /* ---------- contact ---------- */
 .contact__h { font-size: var(--fs-mega); font-weight: 380; line-height: .94; letter-spacing: -.045em; color: var(--accent); margin-bottom: clamp(48px, 7vw, 104px); text-wrap: balance; }
@@ -569,8 +563,6 @@ body.menu-open { overflow: hidden; }
   .step__b { padding-left: 0; grid-template-columns: minmax(0, 1fr); gap: 12px; }
   .step__b .label { justify-self: start; }
 
-  .partner__lockup { grid-template-columns: minmax(0, 1fr); justify-items: start; gap: 20px; }
-  .partner__lockup > :first-child { justify-self: start; }
   .partner__stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .partner__stats div:nth-child(3) { border-left: 0; padding-left: 0; }
   .partner__stats div:nth-child(n+3) { padding-top: 20px; margin-top: 20px; border-top: 1px solid var(--rule-on-accent); }
@@ -584,7 +576,6 @@ body.menu-open { overflow: hidden; }
   .kv { grid-template-columns: minmax(0, 1fr); }
   .kv > div:nth-child(even) { padding-left: 0; border-left: 0; }
   .fields-2 { grid-template-columns: minmax(0, 1fr); }
-  .partner-badge img { width: 88px; }
   .footer__legal { grid-template-columns: minmax(0, 1fr); }
   .hero__ctas .btn { flex: 1 1 auto; justify-content: space-between; }
 }
@@ -767,15 +758,6 @@ body.menu-open { overflow: hidden; }
   .ind__fig { aspect-ratio: 2 / 1; }
   .ind { gap: 16px; padding-bottom: 22px; }
 
-  /* partner lock-up: one centred row, not three stacked pieces */
-  .partner__lockup { grid-template-columns: auto auto auto; justify-content: center; justify-items: center; gap: 14px; padding-block: 28px; margin-bottom: 36px; }
-  .partner__lockup > :first-child { justify-self: center; }
-  .partner__lockup .logo { gap: 9px; }
-  .partner__lockup .logo__mark { width: 28px; }
-  .partner__lockup .logo__name { font-size: .98rem; }
-  .partner__lockup .logo__sub { font-size: .56rem; margin-top: 4px; }
-  .partner__lockup img { width: 104px; }
-  .partner__x { font-size: 1rem; }
 
   /* map caption: coordinates on one line, link under it */
   .contact__map figcaption { flex-direction: column; align-items: flex-start; gap: 2px; }
@@ -848,9 +830,14 @@ body.menu-open { overflow: hidden; }
   .step__b { padding: 0; }
   .step__b p { display: none; }
 
-  /* partner: one paragraph */
-  .partner__grid .prose p:nth-child(2) { display: none; }
   .partner__stats b { font-size: 1.9rem; }
+  /* news: three short figures stay on one row */
+  .partner__stats--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .partner__stats--3 div { padding: 16px 0 0 12px; }
+  .partner__stats--3 div:first-child { padding-left: 0; }
+  .partner__stats--3 div:nth-child(3) { border-left: 1px solid var(--rule-on-accent); padding: 16px 0 0 12px; margin-top: 0; border-top: 0; }
+  .partner__stats--3 b { font-size: 1.25rem; letter-spacing: -.02em; }
+  .partner__stats--3 span { font-size: .56rem; }
   .partner__note { font-size: .76rem; }
 
   /* careers teaser: text only */
@@ -909,7 +896,6 @@ body.menu-open { overflow: hidden; }
   .hero__side p { font-size: 1.02rem; line-height: 1.45; color: rgba(255,255,255,.86); }
   .hero__ctas .btn { min-height: 54px; }
   .partner-badge { padding: 0; background: none; border: 0; gap: 12px; -webkit-backdrop-filter: none; backdrop-filter: none; }
-  .partner-badge img { width: 64px; }
   .partner-badge__txt { padding-left: 12px; gap: 2px; }
   .partner-badge__txt .label { font-size: .6rem; }
   .partner-badge__txt > span:last-child { font-size: .8rem; }

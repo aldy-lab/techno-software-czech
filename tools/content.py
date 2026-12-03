@@ -20,8 +20,6 @@ FAQ = [
      "Yes. We work with clients across the EU and beyond, in the CET time zone, under contracts governed by Czech law unless agreed otherwise."),
     ("How do you handle data protection and security?",
      "We process personal data under GDPR, sign your NDA and security policies, and give engineers only the access their work requires. Access is removed on the day an engagement ends."),
-    ("What is your relationship with Damas Engineering?",
-     "Techno Software Czech is a spin-off of Damas Engineering Consulting. You contract with us in Prague; through the Damas network of 500 experts in five countries we can staff rare roles and grow a team quickly."),
 ]
 
 # ------------------------------------------------------------------ insights

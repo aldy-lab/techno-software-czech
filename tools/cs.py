@@ -4,14 +4,13 @@ before anything here is quoted back to a client."""
 
 CS = {
 # ---------------------------------------------------------------- head, chrome
-"Prague-based technical team augmentation. Senior software, embedded, QA and DevOps engineers who join your team — for fintech, automotive, manufacturing and more. A spin-off of Damas Engineering.":
-    "Technický team augmentation z Prahy. Seniorní softwaroví, embedded, QA a DevOps inženýři, kteří se zapojí do vašeho týmu — pro fintech, automotive, výrobu a další obory. Spin-off společnosti Damas Engineering.",
+"Prague-based technical team augmentation. Senior software, embedded, QA and DevOps engineers who join your team — for fintech, automotive, manufacturing and more.":
+    "Technický team augmentation z Prahy. Seniorní softwaroví, embedded, QA a DevOps inženýři, kteří se zapojí do vašeho týmu — pro fintech, automotive, výrobu a další obory.",
 "Techno Software Czech — Engineering teams, extended.": "Techno Software Czech — Inženýrské týmy, rozšířené.",
-"Prague-based technical team augmentation for fintech, automotive, manufacturing and more. A spin-off of Damas Engineering.":
-    "Technický team augmentation z Prahy pro fintech, automotive, výrobu a další obory. Spin-off společnosti Damas Engineering.",
+"Prague-based technical team augmentation for fintech, automotive, manufacturing and more.":
+    "Technický team augmentation z Prahy pro fintech, automotive, výrobu a další obory.",
 "Main": "Hlavní",
 "Mobile": "Mobilní menu",
-"Damas Engineering": "=",
 "Technologies we staff": "Technologie, pro které hledáme lidi",
 "Comparison of ways to add engineers": "Srovnání způsobů, jak získat inženýry",
 "Request engineers": "Poptat inženýry",
@@ -42,8 +41,6 @@ CS = {
 "Senior engineers who join your squad, ship in your stack and work in your time zone. From one specialist to a full delivery team.":
     "Seniorní inženýři, kteří se zapojí do vašeho týmu, pracují ve vašem stacku a ve vašem časovém pásmu. Od jednoho specialisty po celý dodávkový tým.",
 'Request engineers <span class="btn__icon"><svg/></span>': 'Poptat inženýry <span class="btn__icon"><svg/></span>',
-'Spin-off O<span class="lc">f</span>': 'Spin-off společnosti<span class="lc"></span>',
-"Damas Engineering — 500 experts, 5 countries.": "Damas Engineering — 500 odborníků, 5 zemí.",
 "Engineering teams,<br><em>extended.</em>": "Inženýrské týmy,<br><em>rozšířené.</em>",
 "Prague 1": "Praha 1",
 "Headquarters": "Sídlo",
@@ -51,7 +48,6 @@ CS = {
 "Your working hours": "Vaše pracovní doba",
 "EU": "=",
 "Contracts under Czech law": "České právo",
-"Experts in the Damas network": "Odborníků v síti Damas",
 
 # ---------------------------------------------------------------- marquee
 "Java &amp; Spring": "=", ".NET / C#": "=", "Python": "=", "Go": "=", "TypeScript": "=", "React": "=",
@@ -63,12 +59,12 @@ CS = {
 "Who": "Kdo",
 "we are": "jsme",
 "50.08° N · 14.42° E — Praha": "50,08° s. š. · 14,42° v. d. — Praha",
-"Techno Software Czech is a Czech engineering company, born as a consulting-services spin-off of the well-established firm Damas Engineering Consulting s.r.o., that places senior software engineers, testers and DevOps specialists directly inside client teams.":
-    "Techno Software Czech je česká inženýrská společnost, která vznikla jako spin-off konzultačních služeb zavedené firmy Damas Engineering Consulting s.r.o. a umisťuje seniorní softwarové inženýry, testery a DevOps specialisty přímo do týmů klientů.",
+"Techno Software Czech is a Prague engineering company that places senior software engineers, testers and DevOps specialists directly inside client teams.":
+    "Techno Software Czech je pražská inženýrská společnost, která umisťuje seniorní softwarové inženýry, testery a DevOps specialisty přímo do týmů klientů.",
 "You keep the roadmap, the rituals and the code ownership. We find the people, vet them technically, handle contracts and payroll, and stay accountable for how they perform. When the project grows, the team grows with it — when it settles, it scales back without layoffs on your side.":
     "Roadmapa, rituály i vlastnictví kódu zůstávají u vás. My najdeme lidi, technicky je prověříme, zajistíme smlouvy a mzdy a ručíme za jejich výkon. Když projekt roste, roste s ním i tým — když se ustálí, tým se zmenší bez propouštění na vaší straně.",
-"As part of the Damas Engineering group we reach a network of 500 specialists in five countries, so rare profiles — AUTOSAR, core-banking, safety-critical QA — are a search, not a gamble.":
-    "Jako součást skupiny Damas Engineering máme přístup k síti 500 specialistů v pěti zemích, takže vzácné profily — AUTOSAR, core banking, QA pro bezpečnostně kritické systémy — jsou otázkou hledání, ne náhody.",
+"We recruit for each role from our own talent pool and the wider Czech and European market, so rare profiles — AUTOSAR, core-banking, safety-critical QA — are a search, not a gamble.":
+    "Každou roli obsazujeme z vlastního talent poolu i z širšího českého a evropského trhu, takže vzácné profily — AUTOSAR, core banking, QA pro bezpečnostně kritické systémy — jsou otázkou hledání, ne náhody.",
 "Seniority": "Seniorita",
 "Mid to principal": "Od mediora po principal",
 "Languages": "Jazyky",
@@ -235,8 +231,8 @@ CS = {
     "Hovor s vaším vedoucím vývoje o stacku, týmu, senioritě a způsobu práce. Výsledek sepíšeme jako profil role ke schválení.",
 "Day 1": "Den 1",
 "Shortlist": "Shortlist",
-"We search our bench and the Damas Engineering network, run technical screening, and send you a short list of people we would hire ourselves.":
-    "Prohledáme vlastní bench i síť Damas Engineering, provedeme technický screening a pošleme vám krátký seznam lidí, které bychom sami přijali.",
+"We search our talent pool and the wider market, run technical screening, and send you a short list of people we would hire ourselves.":
+    "Prohledáme vlastní talent pool i širší trh, provedeme technický screening a pošleme vám krátký seznam lidí, které bychom sami přijali.",
 "Within a week": "Do týdne",
 "Interview &amp; onboard": "Pohovor a nástup",
 "You interview, you decide. We handle the contract, equipment and access, and the engineer joins your next sprint planning.":
@@ -246,20 +242,6 @@ CS = {
     "Pravidelné schůzky s vámi i s inženýrem, zpětná vazba k výkonu a náhrada, pokud to nesedí. Lidi přidáváte nebo uvolňujete po měsících.",
 "Ongoing": "Průběžně",
 
-# ---------------------------------------------------------------- Damas
-"×": "=",
-"Local team.<br>International bench.": "Místní tým.<br>Mezinárodní zázemí.",
-"Techno Software Czech is a spin-off of Damas Engineering, an IT engineering and staff-augmentation group founded in 2012 and headquartered in Brno, with teams in five countries.":
-    "Techno Software Czech je spin-off společnosti Damas Engineering — skupiny pro IT inženýrství a staff augmentation, založené v roce 2012 se sídlem v Brně a s týmy v pěti zemích.",
-"You work with one Prague company and one contract. Behind it sits a network large enough to staff niche roles quickly and to keep a team stable as it grows.":
-    "Spolupracujete s jednou pražskou firmou na jednu smlouvu. Za ní stojí síť dost velká na to, aby rychle obsadila i specializované role a udržela tým stabilní, když roste.",
-"damasengineering.com <svg/>": "=",
-"Experts in the network": "Odborníků v síti",
-"Countries": "Zemí",
-"Damas founded": "Založení Damas",
-"ISO 9001": "=",
-"Damas quality system": "Systém kvality Damas",
-"* Network figures and certification refer to Damas Engineering.": "* Údaje o síti a certifikace se vztahují ke společnosti Damas Engineering.",
 
 # ---------------------------------------------------------------- careers teaser
 "For engineers": "Pro inženýry",
@@ -310,9 +292,6 @@ CS = {
 "How do you handle data protection and security?": "Jak řešíte ochranu dat a bezpečnost?",
 "We process personal data under GDPR, sign your NDA and security policies, and give engineers only the access their work requires. Access is removed on the day an engagement ends.":
     "Osobní údaje zpracováváme podle GDPR, podepisujeme vaše NDA a bezpečnostní politiky a inženýrům dáváme jen přístupy, které k práci potřebují. V den skončení spolupráce přístupy rušíme.",
-"What is your relationship with Damas Engineering?": "Jaký je váš vztah ke společnosti Damas Engineering?",
-"Techno Software Czech is a spin-off of Damas Engineering Consulting. You contract with us in Prague; through the Damas network of 500 experts in five countries we can staff rare roles and grow a team quickly.":
-    "Techno Software Czech je spin-off společnosti Damas Engineering Consulting. Smlouvu uzavíráte s námi v Praze; díky síti Damas s 500 odborníky v pěti zemích umíme obsadit i vzácné role a rychle rozšířit tým.",
 
 # ---------------------------------------------------------------- contact
 "Tell us the team<br>you need.": "Řekněte nám,<br>jaký tým potřebujete.",
@@ -339,7 +318,6 @@ CS = {
 "Open in maps <svg/>": "Otevřít v mapách <svg/>",
 
 # ---------------------------------------------------------------- footer
-"Technical team augmentation from Prague. A spin-off of Damas Engineering.": "Technický team augmentation z Prahy. Spin-off společnosti Damas Engineering.",
 "Build a team": "Sestav tým",
 "30-second game": "Hra na 30 sekund",
 "About": "O nás",
@@ -483,8 +461,6 @@ CS = {
 "Enquiries that do not lead to cooperation are deleted within 12 months. Data relating to a contract is kept for as long as tax and accounting law requires.":
     "Poptávky, které nevedou ke spolupráci, mažeme do 12 měsíců. Údaje související se smlouvou uchováváme po dobu, kterou vyžadují daňové a účetní předpisy.",
 "Who processes it": "Kdo údaje zpracovává",
-"The site is hosted by Vercel Inc. Data shared with our partner Damas Engineering is limited to what is needed to staff a request, and candidate data only with the candidate's agreement.":
-    "Web hostuje společnost Vercel Inc. Se společností Damas Engineering sdílíme jen údaje nutné k obsazení poptávky a údaje uchazečů pouze s jejich souhlasem.",
 "Your rights": "Vaše práva",
 "You may request access, correction, deletion, restriction or portability of your data, object to processing and withdraw consent. You may also complain to the Czech Office for Personal Data Protection (<a href=\"https://uoou.gov.cz\" rel=\"noopener\">uoou.gov.cz</a>).":
     "Máte právo na přístup ke svým údajům, jejich opravu, výmaz, omezení zpracování a přenositelnost, právo vznést námitku proti zpracování a odvolat souhlas. Stížnost můžete podat také u Úřadu pro ochranu osobních údajů (<a href=\"https://uoou.gov.cz\" rel=\"noopener\">uoou.gov.cz</a>).",
@@ -499,8 +475,8 @@ CS.update({
 "CV (PDF or Word, max 4 MB)": "CV (PDF nebo Word, max. 4 MB)",
 "When you send a form, its contents are passed to our email delivery provider, <span data-processor></span>, which delivers them to our inbox and keeps them only as long as delivery requires.":
     "Když odešlete formulář, jeho obsah předáme našemu poskytovateli doručování e-mailů, <span data-processor></span>, který jej doručí do naší schránky a uchovává jen po dobu nutnou k doručení.",
-"The site is hosted by Vercel Inc.; messages you send through its forms are processed in Vercel's Frankfurt region (EU). Data shared with our partner Damas Engineering is limited to what is needed to staff a request, and candidate data only with the candidate's agreement.":
-    "Web hostuje společnost Vercel Inc.; zprávy odeslané formuláři se zpracovávají v regionu Vercel ve Frankfurtu (EU). Se společností Damas Engineering sdílíme jen údaje nutné k obsazení poptávky a údaje uchazečů pouze s jejich souhlasem.",
+"The site is hosted by Vercel Inc.; messages you send through its forms are processed in Vercel's Frankfurt region (EU).":
+    "Web hostuje společnost Vercel Inc.; zprávy odeslané formuláři se zpracovávají v regionu Vercel ve Frankfurtu (EU).",
 "<p>This website sets no cookies and loads no third-party trackers, fonts or embeds. We count visits with Plausible Analytics, a cookieless service hosted in the EU that stores no personal data and no IP addresses; it shows us only totals such as page views, referring sites and countries.</p>": "=",
 "This website sets no cookies and loads no third-party trackers, fonts or embeds. We count visits with Plausible Analytics, a cookieless service hosted in the EU that stores no personal data and no IP addresses; it shows us only totals such as page views, referring sites and countries.":
     "Tento web nepoužívá cookies a nenačítá žádné sledovací nástroje, fonty ani vložený obsah třetích stran. Návštěvnost měříme službou Plausible Analytics, která funguje bez cookies, je hostovaná v EU a neukládá osobní údaje ani IP adresy; ukazuje nám jen souhrnná čísla, jako jsou zobrazení stránek, odkazující weby a země.",
@@ -533,8 +509,8 @@ CS.update({
 "6. After the start": "6. Po nástupu",
 "Vetting starts before any candidate. A call with your engineering lead covers the stack, the seniority, the domain and the way the team works. We write it back as a role profile — must-haves, nice-to-haves and what the first months will look like — and search only once you have approved it.":
     "Prověřování začíná dřív než první kandidát. Hovor s vaším vedoucím vývoje pokryje stack, senioritu, obor a způsob práce týmu. Sepíšeme z něj profil role — nutné požadavky, výhody a podobu prvních měsíců — a hledat začneme, až ho schválíte.",
-"We search our own bench and the Damas Engineering network. A recruiter checks experience against the profile, availability, notice period, preferred work mode, language and expectations — so nobody reaches an interview who could not start.":
-    "Hledáme ve vlastním benchi a v síti Damas Engineering. Recruiter porovná zkušenosti s profilem a ověří dostupnost, výpovědní lhůtu, preferovanou formu práce, jazyk a očekávání — aby se k pohovoru nedostal nikdo, kdo by nemohl nastoupit.",
+"We search our own talent pool and the wider market. A recruiter checks experience against the profile, availability, notice period, preferred work mode, language and expectations — so nobody reaches an interview who could not start.":
+    "Hledáme ve vlastním talent poolu a na širším trhu. Recruiter porovná zkušenosti s profilem a ověří dostupnost, výpovědní lhůtu, preferovanou formu práce, jazyk a očekávání — aby se k pohovoru nedostal nikdo, kdo by nemohl nastoupit.",
 "Every candidate is interviewed for 60 to 90 minutes by an engineer who works in the same stack. It is a conversation about real work — systems they built, decisions they made and would change, how they debug and review — not trick puzzles. Where it helps, we add a short practical exercise close to the work in your team.":
     "S každým kandidátem vede 60 až 90minutový pohovor inženýr, který pracuje ve stejném stacku. Je to rozhovor o skutečné práci — systémech, které postavil, rozhodnutích, která udělal a dnes by změnil, o tom, jak ladí a dělá code review — žádné chytáky. Kde to pomůže, přidáme krátké praktické zadání blízké práci ve vašem týmu.",
 "We check references with previous leads and talk with the candidate about the team they would join. Candidates are proposed only for projects they have agreed to, so the people you meet actually want the job.":
@@ -565,8 +541,8 @@ CS.update({
 "<strong>A hiring freeze</strong> while the work keeps coming.": "<strong>Zmrazený nábor</strong>, zatímco práce přibývá.",
 "<strong>Cover</strong> for parental leave, a long notice period or a key person moving on.":
     "<strong>Zástup</strong> za rodičovskou dovolenou, dlouhou výpovědní lhůtu nebo odchod klíčového člověka.",
-"A call with your engineering lead gives us the stack, the seniority and the way the team works. We search our own bench and the Damas Engineering network, screen candidates technically and send a shortlist — normally within a week. You interview and decide. We handle the contract, equipment and access, and the engineer joins your next sprint planning — usually two to four weeks after the first call.":
-    "Z hovoru s vaším vedoucím vývoje zjistíme stack, senioritu a způsob práce týmu. Prohledáme vlastní bench i síť Damas Engineering, kandidáty technicky prověříme a pošleme shortlist — zpravidla do týdne. Pohovor vedete a rozhodujete vy. My zajistíme smlouvu, vybavení a přístupy a inženýr se připojí k vašemu dalšímu plánování sprintu — obvykle dva až čtyři týdny po prvním hovoru.",
+"A call with your engineering lead gives us the stack, the seniority and the way the team works. We search our own talent pool and the wider market, screen candidates technically and send a shortlist — normally within a week. You interview and decide. We handle the contract, equipment and access, and the engineer joins your next sprint planning — usually two to four weeks after the first call.":
+    "Z hovoru s vaším vedoucím vývoje zjistíme stack, senioritu a způsob práce týmu. Prohledáme vlastní talent pool i širší trh, kandidáty technicky prověříme a pošleme shortlist — zpravidla do týdne. Pohovor vedete a rozhodujete vy. My zajistíme smlouvu, vybavení a přístupy a inženýr se připojí k vašemu dalšímu plánování sprintu — obvykle dva až čtyři týdny po prvním hovoru.",
 "After that we stay involved: regular check-ins with you and the engineer, feedback in both directions, and a replacement if the fit is not right.":
     "Potom zůstáváme v kontaktu: pravidelné schůzky s vámi i s inženýrem, zpětná vazba oběma směry a náhrada, pokud to nesedí.",
 "One monthly invoice for the whole team, in EUR, USD or CZK, based on approved time sheets.": "Jedna měsíční faktura za celý tým, v EUR, USD nebo CZK, podle schválených výkazů práce.",
@@ -578,8 +554,8 @@ CS.update({
     "Platební platformy, integrace core bankingu a obchodní systémy — kde správnost a auditní stopa nejsou předmětem vyjednávání.",
 
 # dedicated teams
-"A complete cross-functional team — engineers, QA, tech lead and delivery manager — working only on your product. Built in Prague with the Damas Engineering network.":
-    "Kompletní cross-funkční tým — inženýři, QA, tech lead a delivery manažer — pracující jen na vašem produktu. Sestavený v Praze se sítí Damas Engineering.",
+"A complete cross-functional team — engineers, QA, tech lead and delivery manager — working only on your product. Built and run from Prague.":
+    "Kompletní cross-funkční tým — inženýři, QA, tech lead a delivery manažer — pracující jen na vašem produktu. Sestavený a řízený z Prahy.",
 "Dedicated development teams, assembled around your product": "Dedikované vývojové týmy sestavené kolem vašeho produktu",
 "Dedicated development teams, assembled around your product — Techno Software Czech": "Dedikované vývojové týmy sestavené kolem vašeho produktu — Techno Software Czech",
 "A complete, cross-functional team with its own tech lead, aligned to your product goals and working only for you — without the months it takes to hire one.":
@@ -796,4 +772,24 @@ CS.update({
 "Metering": "Měření", "Meter-data platforms": "Platformy pro data z měřidel", "OT integrations": "Integrace OT", "Critical": "Kritická",
 "Infrastructure security": "Bezpečnost infrastruktury",
 "Identity and access": "Identity a přístupy", "Network software": "Síťový software", "Least privilege": "Minimální oprávnění", "By default": "Ve výchozím stavu",
+
+# ---------------------------------------------------------------- news (3 Dec 2026)
+"Dec 2026": "12 / 2026",
+"News": "Novinky",
+"A significant consulting contract with an established Czech company.": "Významná konzultační zakázka od zavedené české společnosti.",
+"EN · CZ · IT": "=",
+"Working languages": "Pracovní jazyky",
+"News · 3 December 2026": "Novinky · 3. prosince 2026",
+"A significant consulting contract.": "Významná konzultační zakázka.",
+"Techno Software Czech has been awarded a significant consulting contract by a well-established company in the Czech Republic.":
+    "Techno Software Czech získala významnou konzultační zakázku od zavedené společnosti v České republice.",
+"The client is not named here. If you need engineers for a project of your own, we are taking on new engagements.":
+    "Jméno klienta zde neuvádíme. Pokud potřebujete inženýry pro vlastní projekt, přijímáme nové spolupráce.",
+"Request engineers <svg/>": "Poptat inženýry <svg/>",
+"Consulting": "Konzultace",
+"Contract": "Zakázka",
+"CZ": "=",
+"Client based in": "Sídlo klienta",
+"Announced": "Oznámeno",
+"Technical team augmentation from Prague.": "Technický team augmentation z Prahy.",
 })

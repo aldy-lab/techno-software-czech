@@ -436,7 +436,7 @@ PRIVACY = f"""<main id="main" class="doc"><div class="wrap">
 <h2>How long</h2>
 <p>Enquiries that do not lead to cooperation are deleted within 12 months. Data relating to a contract is kept for as long as tax and accounting law requires.</p>
 <h2>Who processes it</h2>
-<p>The site is hosted by Vercel Inc.; messages you send through its forms are processed in Vercel's Frankfurt region (EU). Data shared with our partner Damas Engineering is limited to what is needed to staff a request, and candidate data only with the candidate's agreement.</p>
+<p>The site is hosted by Vercel Inc.; messages you send through its forms are processed in Vercel's Frankfurt region (EU).</p>
 <h2>Your rights</h2>
 <p>You may request access, correction, deletion, restriction or portability of your data, object to processing and withdraw consent. You may also complain to the Czech Office for Personal Data Protection (<a href="https://uoou.gov.cz" rel="noopener">uoou.gov.cz</a>).</p>
 </div></div></main>"""

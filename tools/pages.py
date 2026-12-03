@@ -24,7 +24,7 @@ SERVICES = [
 <li><strong>Cover</strong> for parental leave, a long notice period or a key person moving on.</li>
 </ul>
 <h2 id="how">How it works</h2>
-<p>A call with your engineering lead gives us the stack, the seniority and the way the team works. We search our own bench and the Damas Engineering network, screen candidates technically and send a shortlist — normally within a week. You interview and decide. We handle the contract, equipment and access, and the engineer joins your next sprint planning — usually two to four weeks after the first call.</p>
+<p>A call with your engineering lead gives us the stack, the seniority and the way the team works. We search our own talent pool and the wider market, screen candidates technically and send a shortlist — normally within a week. You interview and decide. We handle the contract, equipment and access, and the engineer joins your next sprint planning — usually two to four weeks after the first call.</p>
 <p>After that we stay involved: regular check-ins with you and the engineer, feedback in both directions, and a replacement if the fit is not right.</p>
 <h2 id="terms">Terms</h2>
 <ul>
@@ -39,7 +39,7 @@ SERVICES = [
         "slug": "dedicated-teams", "stats": [('4 – 20', 'People per team'), ('1', 'Accountable lead'), ('Monthly', 'Scale up or down')], "scene": "team", "n": "02",
         "name": "Dedicated teams",
         "title": "Dedicated development teams, assembled around your product",
-        "desc": "A complete cross-functional team — engineers, QA, tech lead and delivery manager — working only on your product. Built in Prague with the Damas Engineering network.",
+        "desc": "A complete cross-functional team — engineers, QA, tech lead and delivery manager — working only on your product. Built and run from Prague.",
         "lead": "A complete, cross-functional team with its own tech lead, aligned to your product goals and working only for you — without the months it takes to hire one.",
         "tags": ["Tech lead included", "Shared roadmap", "Velocity reporting", "4 – 20 people"],
         "industries": ["fintech", "healthcare", "energy"],
@@ -302,7 +302,7 @@ VETTING = {
 <h2 id="brief">1. A role profile you approve</h2>
 <p>Vetting starts before any candidate. A call with your engineering lead covers the stack, the seniority, the domain and the way the team works. We write it back as a role profile — must-haves, nice-to-haves and what the first months will look like — and search only once you have approved it.</p>
 <h2 id="screen">2. Screening</h2>
-<p>We search our own bench and the Damas Engineering network. A recruiter checks experience against the profile, availability, notice period, preferred work mode, language and expectations — so nobody reaches an interview who could not start.</p>
+<p>We search our own talent pool and the wider market. A recruiter checks experience against the profile, availability, notice period, preferred work mode, language and expectations — so nobody reaches an interview who could not start.</p>
 <h2 id="technical">3. A technical interview with an engineer</h2>
 <p>Every candidate is interviewed for 60 to 90 minutes by an engineer who works in the same stack. It is a conversation about real work — systems they built, decisions they made and would change, how they debug and review — not trick puzzles. Where it helps, we add a short practical exercise close to the work in your team.</p>
 <h2 id="references">4. References and fit</h2>
